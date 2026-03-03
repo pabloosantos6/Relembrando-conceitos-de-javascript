@@ -1,0 +1,33 @@
+O que é uma variável?
+
+R;é um espaço na memoria usado para armazenar um valor que pode ser alterado durante o programa
+
+Diferença entre let, var e const?
+
+R;let pode mudar o valor e tem escopo de bloco
+var tabém pode mudar, mas tem espaço ou função
+const não pode ter valor alterado
+
+O que é uma função?
+
+R;é um bloco de códiogo criado para executar uma tarefa
+
+O que é um array?
+
+R;é uma lista que armazena vários valores em uma unica variável
+
+O que é um objeto?
+
+R;é uma estrutura que armazena dados dentro em formato de chave e valor
+
+O que é uma condição (if/else)?
+
+R;é uma estrutura que eecuta uma ação dependendo se a condição for verdadeira ou falsa
+
+O que é um laço de repetição?
+
+R;é uma estrutura que repete um bloco de código várias vezes
+
+O que é JSON?
+
+R;é um formato de texto usado para armazenar e trocar dados entre sistemas
